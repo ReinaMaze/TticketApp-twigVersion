@@ -1,6 +1,3 @@
-Absolutely! Here’s a **full, complete README.md** for your Twig-based ticket app, ready to copy as **one file**:
-
-```markdown
 # Ticket Management System (Twig Version)
 
 A lightweight **Ticket Management System** built with **PHP** and **Twig** for template rendering. This project allows users to create, manage, and track tickets with an intuitive web interface.  
@@ -104,14 +101,6 @@ Open your browser at [http://localhost:8000](http://localhost:8000)
 3. Commit your changes: `git commit -am 'Add new feature'`
 4. Push to the branch: `git push origin feature/your-feature`
 5. Open a pull request
-
----
-
-## License
-
-MIT License
-
-```
 
 This is a **ready-to-use README** with installation, usage, troubleshooting, and contribution instructions all in one file.  
 
