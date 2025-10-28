@@ -1,17 +1,18 @@
 # Ticket Management System (Twig Version)
 
-A lightweight **Ticket Management System** built with **PHP** and **Twig** for template rendering. This project allows users to create, manage, and track tickets with an intuitive web interface.  
+A simple Ticket Management System built using **PHP**, **Twig**, and **local storage database** structure. This project allows users to sign up, log in, and manage tickets with different statuses and priorities.
 
 ---
 
 ## Features
 
-- User authentication (Login & Signup)  
-- Ticket creation, editing, and deletion  
-- Dashboard with ticket statistics  
-- Flash messages for notifications  
-- Simple routing using a custom Router class  
-- Twig templates for clean and maintainable UI  
+- User registration and login
+- Ticket creation, editing, and deletion
+- Dashboard with ticket statistics
+- Status and priority management
+- Session-based flash messages (toast notifications)
+- Fully styled with Tailwind CSS (optional for front-end enhancements)
+- Twig templating engine for clean views
 
 ---
 
@@ -20,55 +21,63 @@ A lightweight **Ticket Management System** built with **PHP** and **Twig** for t
 ```
 
 twig-version/
-├── public/
-│   └── index.php           # Entry point
-├── src/
-│   ├── Database.php        # Database class (local JSON or array storage)
-│   └── Router.php          # Routing & controller logic
-├── templates/              # Twig templates
-│   ├── landing.twig
-│   ├── auth.twig
-│   ├── dashboard.twig
-│   └── tickets.twig
-├── vendor/                 # Composer dependencies
-├── composer.json
-└── README.md
+│
+├─ src/               # PHP source code
+│  ├─ Database.php    # Handles database logic
+│  ├─ Router.php      # Handles routing logic
+│
+├─ templates/         # Twig template files
+│  ├─ auth.twig
+│  ├─ dashboard.twig
+│  ├─ tickets.twig
+│  ├─ landing.twig
+│
+├─ public/            # Public directory (DocumentRoot)
+│  ├─ index.php       # Entry point
+│
+├─ vendor/            # Composer dependencies
+├─ composer.json
+├─ composer.lock
+├─ Dockerfile         # Docker configuration for deployment
+└─ README.md
 
 ````
 
 ---
 
-## Prerequisites
+## Requirements
 
-- PHP >= 8.0  
-- Composer  
+- PHP 8.0+
+- Composer
+- Web server (Apache, Nginx) or Docker
+- Optional: Tailwind CSS for styling
 
 ---
 
-## Installation
+## Installation (Local Development)
 
-1. **Clone the repository**  
+1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/twig-version.git
-cd twig-version
+git clone https://github.com/yourusername/ticket-management-app.git
+cd ticket-management-app/twig-version
 ````
 
-2. **Install dependencies**
+2. Install Composer dependencies:
 
 ```bash
 composer install
 ```
 
-3. **Start the PHP built-in server**
+3. Make sure your web server points to the `public` folder as the DocumentRoot.
+
+4. Start your local PHP server (for testing):
 
 ```bash
 php -S localhost:8000 -t public
 ```
 
-4. **Access the app**
-
-Open your browser at [http://localhost:8000](http://localhost:8000)
+5. Visit `http://localhost:8000` in your browser.
 
 ---
 
