@@ -101,8 +101,3 @@ Open your browser at [http://localhost:8000](http://localhost:8000)
 3. Commit your changes: `git commit -am 'Add new feature'`
 4. Push to the branch: `git push origin feature/your-feature`
 5. Open a pull request
-
-This is a **ready-to-use README** with installation, usage, troubleshooting, and contribution instructions all in one file.  
-
-If you want, I can also **add a “Demo Credentials” section** like in your Vue/React version so people can log in immediately. Do you want me to do that?
-```
